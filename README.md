@@ -111,25 +111,25 @@ Electronics & Computer Engineering | Quantum Computing | Robotics | AI
 ## GitHub Stats
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=AdwaithaV&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="GitHub Statistics"
-    width="49%"
-  />
-  <img
-    src="https://streak-stats.demolab.com?user=AdwaithaV&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-    width="49%"
-  />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AdwaithaV&theme=tokyonight" width="100%" alt="GitHub Profile Summary" />
 </p>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdwaithaV&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Most Used Languages"
-    width="45%"
-  />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AdwaithaV&theme=tokyonight" width="48%" alt="GitHub Statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AdwaithaV&theme=tokyonight" width="48%" alt="Most Used Languages" />
 </p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AdwaithaV&theme=tokyonight" width="48%" alt="Commit Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AdwaithaV&theme=tokyonight&utcOffset=5.5" width="48%" alt="Productive Time" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AdwaithaV&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak" />
+</p>
+
+---
+
 
 ---
 
